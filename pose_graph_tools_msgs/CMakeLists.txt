@@ -26,8 +26,6 @@ rosidl_generate_interfaces(
   msg/JistRefinementRequests.msg
   msg/LoopClosureConstraint.msg
   msg/LoopClosureMatch.msg
-  msg/LoopClosures.msg
-  msg/LoopClosuresAck.msg
   msg/PoseGraph.msg
   msg/PoseGraphEdge.msg
   msg/PoseGraphNode.msg
